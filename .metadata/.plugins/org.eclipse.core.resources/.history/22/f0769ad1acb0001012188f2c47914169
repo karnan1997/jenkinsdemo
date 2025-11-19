@@ -1,0 +1,15 @@
+package org.ictkerala.education;
+
+public class Teacher extends person implements payable{
+	double salary;
+	public teacher(String nmae,int age, double salary) {
+		super (name,age);
+		this.salary = salary;
+	}
+void rolr() {
+	System.out.println(name+"is a teacher");
+}
+void calculatepay() {
+	System.out.println("monthly salary : Rs."+salary);
+}
+}

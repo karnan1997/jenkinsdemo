@@ -1,0 +1,19 @@
+package org.ictkerala.level1;
+/*practice different types of operators.
+ * Unary operators,Binary operators
+ * Arithametic operators, Relational Operatores,Logical operators,Assingment Operators;
+ */
+public class UnaryOperation {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+int mark=70;
+//System.out.println(++mark);
+System.out.println(mark++);
+System.out.println(mark+2);
+System.out.println(--mark);
+mark--;
+System.out.println(mark++);
+	}
+
+}

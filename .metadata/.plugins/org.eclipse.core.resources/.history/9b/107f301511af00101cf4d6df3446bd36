@@ -1,0 +1,20 @@
+package org.ictkerala.level1;
+/* To read a value from the user and check whether it is a palindrome or not
+ */
+import java.util.Scanner;
+
+public class palindrome {
+	
+
+
+	public static void main(String[] args) {
+	int a =10;
+	int b = 5;
+	int substract = a-b;
+	System.out.println(+b+" substracted from" + a + " gives " +substract );
+	
+	
+		
+	}
+
+}

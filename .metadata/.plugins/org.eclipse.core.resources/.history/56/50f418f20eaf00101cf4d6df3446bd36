@@ -1,0 +1,21 @@
+package org.ictkerala.level1;
+/* To read a value from the user and check whether it is a palindrome or not
+ */
+import java.util.Scanner;
+
+public class palindrome {
+	
+
+
+	public static void main(String[] args) {
+		int a=10;
+		int b=12;
+		int sum=0;
+		System.out.println("a = "+a);
+		System.out.println("b = "+b);
+		sum=a+b;
+		System.out.println(sum +"is the sum of " +a+ "and" +b);
+		
+	}
+
+}

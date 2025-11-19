@@ -1,0 +1,17 @@
+package org.ictkerala.level1;
+/* To read a value from the user and check whether it is a palindrome or not
+ */
+import java.util.Scanner;
+
+import jdk.internal.misc.FileSystemOption;
+
+public class palindrome {
+
+	public static void main(String[] args) {
+		int i=5;
+		i++;
+		System.out.println(i);
+
+	}
+
+}

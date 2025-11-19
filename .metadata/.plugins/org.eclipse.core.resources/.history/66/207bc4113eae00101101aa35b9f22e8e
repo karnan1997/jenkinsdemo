@@ -1,0 +1,28 @@
+package org.ictkerala.level1;
+/* To familiarize the concept of switch in java
+ */
+import java.util.scanner;
+public class colors {
+
+	public static void main(String[] args) {
+		String color;
+		Scanner sc=new Scanner(System.in);
+		System.out.println("enter your favorite color");
+		color=sc.nextLine();
+		//switch statement
+		switch (color) {
+		case "red":System.out.println("wow! it is a beautiful choice");
+		break;
+		case "blue":System.out.println("yes,bluen is favorite too");
+		break;
+		case "green":System.out.println("Thats nice, green is always a cool color");
+		default:System.out.println("its not in our list,but its also a good color");
+		}
+		
+		
+				
+		
+
+	}
+
+}
